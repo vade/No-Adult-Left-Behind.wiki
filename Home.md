@@ -3,15 +3,16 @@ Welcome to the No-Adult-Left-Behind wiki!
 
 # Things we want to do
 
-* provide historical facts in an easy to use manner 
-* further critical reasoning and fact based discourse
+* surface historical facts about education in an easy to use manner 
+* act as a resource for critical reasoning
+* provide a fun, easy to use interface that is easily shareable on social
 * help educate
-* provide an easy to use interface for what has changed in the global understanding
 
 # Things we probably dont want to do?
 
 * Add to a furthering hateful political discourse
-* speak on current or new political policy
+* Speak on current or new political policy
+* make value judgements on the data.
 
 # General Strategy
 

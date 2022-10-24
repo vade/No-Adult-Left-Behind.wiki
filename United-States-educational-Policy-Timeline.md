@@ -2,6 +2,25 @@ Historical list of pertinent facts regarding United States educational curriculu
 
 Credit to [American Educational History: A Hypertext Timeline](https://www.eds-resources.com/educationhistorytimeline.html)
 
+## 1982
+
+* In the case of [Edwards v. Aguillard,](https://www.law.cornell.edu/supremecourt/text/482/578) the U.S. Supreme Court invalidates Louisiana's "Creationism Act," which requires the teaching of creationism whenever evolution is taught, because it violates the [Establishment Clause](http://law2.umkc.edu/faculty/projects/ftrials/conlaw/estabinto.htm) of the First Amendment to the Constitution.
+* [ Madeline C. Hunter's](http://education.stateuniversity.com/pages/2074/Hunter-Madeline-Cheek-1916-1994.html) book, [Mastery Teaching,](http://www.amazon.com/Mastery-Teaching-Madeline-C-Hunter/dp/0935567097/ref=sr_1_4?s=books&ie=UTF8&qid=1424827981&sr=1-4&keywords=madeline+hunter%27s+mastery) is published. Her [teaching model](http://www.onetohio.org/library/Documents/Dr%20Madeline%20Hunter%20Article1.pdf) becomes widely used as teachers throughout the country attend her workshops and become "Hunterized."
+
+## 1984
+* [The ](https://www.congress.gov/bill/98th-congress/senate-bill/2341#:~:text=Carl%20Perkins%20Vocational%20Education%20Act%20of%201984%20-,provisions)%20of%20this%20Act,%20relating%20to%20State%20programs.)[Carl D. Perkins Vocational and Technical Education Act](https://www.congress.gov/bill/98th-congress/senate-bill/2341#:~:text=Carl%20Perkins%20Vocational%20Education%20Act%20of%201984%20-,provisions)%20of%20this%20Act,%20relating%20to%20State%20programs.), is passed with the goal of increasing the quality of vocational-technical education in the U.S. It is reauthorized in 1998 and again in 2006 as the  (PL 109-270).
+
+## 1987 
+* In response to  the [report](http://www.ed.gov/pubs/NatAtRisk/index.html) of the National Commission on Excellence in Education, [A Nation at Risk](https://www2.ed.gov/pubs/NatAtRisk/risk.html), the [National Board of Professional Teaching Standards](https://www.nbpts.org/about/) is formed and [National Board Certification](http://www.nbpts.org/national-board-certification/), based in these standards, is established as a means of "recognizing accomplished teaching."
+
+## 1993 
+* The [Massachusetts Education Reform Act](http://www.doe.mass.edu/commissioner/BuildingOnReform.pdf) requires a common curriculum and statewide tests (Massachusetts Comprehensive Assessment System). As has often been the case, other states follow Massachusetts' lead and implement similar, high-stakes testing programs.
+
+## 1994 
+* The [Improving America's Schools Act (IASA)](https://www.congress.gov/bill/103rd-congress/house-bill/6) is signed into law by [President Bill Clinton](https://www.whitehouse.gov/about-the-white-house/presidents/william-j-clinton/) on January 25th. It. reauthorizes the [ESEA of 1965](http://education.laws.com/elementary-and-secondary-education-act) and includes reforms for Title I; increased funding for bilingual and immigrant education; and provisions for public charter schools, drop-out prevention, and educational technology.
+
+## 2001 
+* The controversial [No Child Left Behind Act (NCLB)](https://www.understood.org/en/articles/no-child-left-behind-nclb-what-you-need-to-know) is approved by Congress and signed into law by [President George W. Bush](https://www.whitehouse.gov/about-the-white-house/presidents/george-w-bush-2/) on January 8, 2002. The law, which reauthorizes the ESEA of 1965 and replaces the Bilingual Education Act of 1968, mandates high-stakes student testing, holds schools accountable for student achievement levels, and provides penalties for schools that do not make adequate yearly progress toward meeting the goals of NCLB.
 
 ## 2009
 * The [Common Core State Standards Initiative](http://www.corestandards.org/), "a state-led effort coordinated by the [National Governors Association Center for Best Practices (NGA Center)](http://www.nga.org/cms/center) and the [Council of Chief State School Officers](http://www.ccsso.org/)," is launched. It is expected that many, perhaps most, [states will adopt them](http://www.corestandards.org/in-the-states).

@@ -18,7 +18,11 @@ Welcome to the No-Adult-Left-Behind wiki!
 
 ### Need historical data on educational policy and curriculum for each locale
 
+US resources
 * [US: National Center for Education Statistics ](https://nces.ed.gov)
+* [American Educational History: A Hypertext Timeline](https://www.eds-resources.com/educationhistorytimeline.html)
+
+Global Resources
 * [Wikidata](https://www.wikidata.org/wiki/Wikidata:Main_Page)
 
 ##  Additional relevant details

@@ -13,7 +13,7 @@
 
 ## History
 
-* Christopher Columbus was not the first to discover North America. While not conclusive, the Vikings predate his visits. [Citation]:(https://www.voanews.com/a/who-discovered-america/3541542.html) 
+* Christopher Columbus was not the first to discover North America. While not conclusive, the Vikings predate his visits. [Citation:](https://www.voanews.com/a/who-discovered-america/3541542.html) 
 
 ### Math
 

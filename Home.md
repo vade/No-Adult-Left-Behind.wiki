@@ -21,6 +21,7 @@ Welcome to the No-Adult-Left-Behind wiki!
 US resources
 * [US: National Center for Education Statistics ](https://nces.ed.gov)
 * [American Educational History: A Hypertext Timeline](https://www.eds-resources.com/educationhistorytimeline.html)
+* [Common Core State Standards Initiative](http://www.corestandards.org)
 
 Global Resources
 * [Wikidata](https://www.wikidata.org/wiki/Wikidata:Main_Page)

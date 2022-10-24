@@ -13,7 +13,7 @@
 
 ## History
 
-* Christopher Columbus was not the first to discover North America. 
+* Christopher Columbus was not the first to discover North America. [Citation]:(https://www.voanews.com/a/who-discovered-america/3541542.html) 
 
 ### Math
 
